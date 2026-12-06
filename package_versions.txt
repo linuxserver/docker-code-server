@@ -3,8 +3,6 @@ NAME                                        VERSION                            T
 @devcontainers/cli                          0.88.0                             npm                      
 @epic-web/invariant                         1.0.0                              npm                      
 @github/copilot                             1.0.73                             npm                      
-@github/copilot-sdk                         1.0.30-preview.0                   npm                      
-@github/copilot-sdk-linux-x64               1.0.30-preview.0                   npm                      
 @hpke/common                                1.10.1                             npm                      
 @hpke/core                                  1.9.0                              npm                      
 @isaacs/fs-minipass                         4.0.1                              npm                      
@@ -12,6 +10,8 @@ NAME                                        VERSION                            T
 @microsoft/1ds-post-js                      3.2.13                             npm                      
 @microsoft/applicationinsights-core-js      2.8.15                             npm                      
 @microsoft/applicationinsights-shims        2.0.2                              npm                      
+@microsoft/copilot-sdk                      2.0.3                              npm                      
+@microsoft/copilot-sdk-linux-x64            2.0.3                              npm                      
 @microsoft/dynamicproto-js                  1.1.9                              npm                      
 @parcel/watcher                             2.5.6                              npm                      
 @phc/format                                 1.0.0                              npm                      
@@ -21,6 +21,7 @@ NAME                                        VERSION                            T
 @vscode/copilot-api                         0.5.2                              npm                      
 @vscode/copilot-typescript-server-plugin    1.0.0                              npm                      
 @vscode/deviceid                            0.1.5                              npm                      
+@vscode/diff                                0.0.2-154                          npm                      
 @vscode/fs-copyfile                         2.0.0                              npm     (+1 duplicate)   
 @vscode/iconv-lite-umd                      0.7.1                              npm                      
 @vscode/native-watchdog                     1.4.6                              npm                      
@@ -31,16 +32,16 @@ NAME                                        VERSION                            T
 @vscode/sqlite3                             5.1.12-vscode                      npm                      
 @vscode/tree-sitter-wasm                    0.3.1                              npm                      
 @vscode/vscode-languagedetection            1.0.23                             npm                      
-@xterm/addon-clipboard                      0.3.0-beta.303                     npm                      
-@xterm/addon-image                          0.10.0-beta.301                    npm                      
-@xterm/addon-ligatures                      0.11.0-beta.301                    npm                      
-@xterm/addon-progress                       0.3.0-beta.301                     npm                      
-@xterm/addon-search                         0.17.0-beta.301                    npm                      
-@xterm/addon-serialize                      0.15.0-beta.301                    npm                      
-@xterm/addon-unicode11                      0.10.0-beta.301                    npm                      
-@xterm/addon-webgl                          0.20.0-beta.300                    npm                      
-@xterm/headless                             6.1.0-beta.303                     npm                      
-@xterm/xterm                                6.1.0-beta.304                     npm                      
+@xterm/addon-clipboard                      0.3.0-beta.335                     npm                      
+@xterm/addon-image                          0.10.0-beta.332                    npm                      
+@xterm/addon-ligatures                      0.11.0-beta.331                    npm                      
+@xterm/addon-progress                       0.3.0-beta.331                     npm                      
+@xterm/addon-search                         0.17.0-beta.331                    npm                      
+@xterm/addon-serialize                      0.15.0-beta.331                    npm                      
+@xterm/addon-unicode11                      0.10.0-beta.331                    npm                      
+@xterm/addon-webgl                          0.20.0-beta.330                    npm                      
+@xterm/headless                             6.1.0-beta.335                     npm                      
+@xterm/xterm                                6.1.0-beta.337                     npm                      
 Microsoft.PowerShell.PSReadLine             2.4.3                              dotnet                   
 Microsoft.PowerShell.PSReadLine.Polyfiller  1.0.0.0                            dotnet  (+1 duplicate)   
 Microsoft.PowerShell.Pager                  1.0.0.0                            dotnet                   
@@ -81,8 +82,8 @@ charenc                                     0.0.2                              n
 chownr                                      1.1.4                              npm                      
 chownr                                      3.0.0                              npm                      
 clojure                                     10.0.0                             npm                      
-code-oss                                    1.146.0                            npm                      
-code-server                                 4.146.0                            npm                      
+code-oss                                    1.149.0                            npm                      
+code-server                                 4.149.0                            npm                      
 coffeescript                                10.0.0                             npm                      
 commander                                   12.1.0                             npm                      
 commander                                   8.3.0                              npm                      
@@ -96,13 +97,13 @@ cookie                                      1.1.1                              n
 cookie-parser                               1.4.7                              npm                      
 cookie-signature                            1.0.6                              npm                      
 cookie-signature                            1.2.2                              npm                      
-copilot-chat                                0.74.0                             npm                      
+copilot-chat                                0.77.0                             npm                      
 coreutils                                   9.4-3ubuntu6.3                     deb                      
 cpp                                         10.0.0                             npm                      
 cron                                        3.0pl1-184ubuntu2                  deb                      
 cron-daemon-common                          3.0pl1-184ubuntu2                  deb                      
 cross-env                                   10.1.0                             npm                      
-cross-spawn                                 7.0.6                              npm                      
+cross-spawn                                 7.1.2                              npm                      
 crypt                                       0.0.2                              npm                      
 csharp                                      10.0.0                             npm                      
 css                                         10.0.0                             npm                      
@@ -204,7 +205,7 @@ http-proxy-agent                            7.0.2                              n
 httpolyglot                                 0.1.2                              npm                      
 https-proxy-agent                           7.0.2                              npm                      
 https-proxy-agent                           7.0.6                              npm                      
-i18next                                     26.7.2                             npm                      
+i18next                                     27.2.7                             npm                      
 iconv-lite                                  0.7.3                              npm                      
 ieee754                                     1.2.1                              npm                      
 inherits                                    2.0.4                              npm     (+1 duplicate)   
@@ -342,6 +343,7 @@ locales                                     2.39-0ubuntu8.12                   d
 log                                         10.0.0                             npm                      
 login                                       1:4.13+dfsg1-4ubuntu3.2            deb                      
 logsave                                     1.47.0-2.4~exp1ubuntu4.1           deb                      
+lossless-json                               4.3.3                              npm                      
 lru-cache                                   11.5.1                             npm                      
 lru-cache                                   7.18.3                             npm                      
 lua                                         10.0.0                             npm                      
@@ -379,7 +381,7 @@ net-tools                                   2.10-0.1ubuntu4.4                  d
 netbase                                     6.4                                deb                      
 netcat-openbsd                              1.226-1ubuntu2                     deb                      
 netmask                                     2.1.1                              npm                      
-node                                        24.22.1                            binary                   
+node                                        24.22.3                            binary                   
 node-abi                                    3.8.0                              npm                      
 node-addon-api                              8.9.2                              npm                      
 node-gyp-build                              4.8.4                              npm                      
@@ -401,6 +403,7 @@ passwd                                      1:4.13+dfsg1-4ubuntu3.2            d
 patch                                       2.7.6-7build3                      deb                      
 path-key                                    3.1.1                              npm                      
 path-to-regexp                              8.4.2                              npm                      
+pdf-preview                                 10.0.0                             npm                      
 pem                                         1.14.8                             npm                      
 pend                                        1.2.0                              npm                      
 perl                                        10.0.0                             npm                      
@@ -522,7 +525,7 @@ vscode-jsonrpc                              10.0.0                             n
 vscode-modern-icons                         1.0.0                              npm                      
 vscode-oniguruma                            1.7.0                              npm                      
 vscode-regexpp                              3.1.0                              npm                      
-vscode-textmate                             9.3.2                              npm                      
+vscode-textmate                             9.4.0                              npm                      
 vscode-theme-seti                           10.0.0                             npm                      
 which                                       2.0.2                              npm                      
 wrappy                                      1.0.2                              npm     (+1 duplicate)   
