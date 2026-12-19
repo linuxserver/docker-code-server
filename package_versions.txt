@@ -104,7 +104,7 @@ crypt                                       0.0.2                               
 csharp                                      10.0.0                                npm                      
 css                                         10.0.0                                npm                      
 css-language-features                       10.0.0                                npm                      
-curl                                        8.5.0-2ubuntu10.16                    deb                      
+curl                                        8.5.0-2ubuntu10.17                    deb                      
 dart                                        10.0.0                                npm                      
 dash                                        0.5.12-6ubuntu5                       deb                      
 data-uri-to-buffer                          6.0.2                                 npm                      
@@ -255,8 +255,8 @@ libcap2                                     1:2.66-5ubuntu2.4                   
 libcbor0.10                                 0.10.2-1.2ubuntu2                     deb                      
 libcom-err2                                 1.47.0-2.4~exp1ubuntu4.1              deb                      
 libcrypt1                                   1:4.4.36-4build1                      deb                      
-libcurl3t64-gnutls                          8.5.0-2ubuntu10.16                    deb                      
-libcurl4t64                                 8.5.0-2ubuntu10.16                    deb                      
+libcurl3t64-gnutls                          8.5.0-2ubuntu10.17                    deb                      
+libcurl4t64                                 8.5.0-2ubuntu10.17                    deb                      
 libdb5.3t64                                 5.3.28+dfsg2-7                        deb                      
 libdebconfclient0                           0.271ubuntu3                          deb                      
 libedit2                                    3.1-20230828-1build1                  deb                      
@@ -298,7 +298,7 @@ libpam-modules-bin                          1.5.3-5ubuntu5.7                    
 libpam-runtime                              1.5.3-5ubuntu5.7                      deb                      
 libpam0g                                    1.5.3-5ubuntu5.7                      deb                      
 libpcre2-8-0                                10.42-4ubuntu2.2                      deb                      
-libperl5.38t64                              5.38.2-3.2ubuntu0.8                   deb                      
+libperl5.38t64                              5.38.2-3.2ubuntu0.9                   deb                      
 libproc2-0                                  2:4.0.4-4ubuntu3.3                    deb                      
 libpsl5t64                                  0.21.2-1.1build1                      deb                      
 libreadline8t64                             8.2-4build1                           deb                      
@@ -403,9 +403,9 @@ pdf-preview                                 10.0.0                              
 pem                                         1.14.8                                npm                      
 pend                                        1.2.0                                 npm                      
 perl                                        10.0.0                                npm                      
-perl                                        5.38.2-3.2ubuntu0.8                   deb                      
-perl-base                                   5.38.2-3.2ubuntu0.8                   deb                      
-perl-modules-5.38                           5.38.2-3.2ubuntu0.8                   deb                      
+perl                                        5.38.2-3.2ubuntu0.9                   deb                      
+perl-base                                   5.38.2-3.2ubuntu0.9                   deb                      
+perl-modules-5.38                           5.38.2-3.2ubuntu0.9                   deb                      
 php                                         10.0.0                                npm                      
 php-language-features                       10.0.0                                npm                      
 picomatch                                   4.0.4                                 npm                      
