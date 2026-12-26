@@ -220,7 +220,7 @@ isexe                                       2.0.0                               
 jake                                        10.0.0                                npm                      
 java                                        10.0.0                                npm                      
 javascript                                  10.0.0                                npm                      
-jq                                          1.7.1-3ubuntu0.24.04.3                deb                      
+jq                                          1.7.1-3ubuntu0.24.04.4                deb                      
 js-debug                                    1.151.0                               npm                      
 js-debug-companion                          1.1.3                                 npm                      
 js-yaml                                     5.5.0                                 npm                      
@@ -232,7 +232,7 @@ julia                                       10.0.0                              
 katex                                       0.16.47                               npm                      
 kerberos                                    2.1.1                                 npm                      
 keyboxd                                     2.4.4-2ubuntu17.7                     deb                      
-krb5-locales                                1.20.1-6ubuntu2.12                    deb                      
+krb5-locales                                1.20.1-6ubuntu2.13                    deb                      
 latex                                       10.0.0                                npm                      
 less                                        10.0.0                                npm                      
 less                                        590-2ubuntu2.1                        deb                      
@@ -260,8 +260,8 @@ libcurl4t64                                 8.5.0-2ubuntu10.17                  
 libdb5.3t64                                 5.3.28+dfsg2-7                        deb                      
 libdebconfclient0                           0.271ubuntu3                          deb                      
 libedit2                                    3.1-20230828-1build1                  deb                      
-liberror-perl                               0.17029-2                             deb                      
-libexpat1                                   2.6.1-2ubuntu0.9                      deb                      
+liberror-perl                               0.17029-2ubuntu0.1                    deb                      
+libexpat1                                   2.6.1-2ubuntu0.10                     deb                      
 libext2fs2t64                               1.47.0-2.4~exp1ubuntu4.1              deb                      
 libffi8                                     3.4.6-1build1                         deb                      
 libfido2-1                                  1.14.0-1build3                        deb                      
@@ -272,14 +272,14 @@ libgdbm6t64                                 1.23-5.1build1                      
 libgmp10                                    2:6.3.0+dfsg-2ubuntu6.1               deb                      
 libgnutls30t64                              3.8.3-1.1ubuntu3.6                    deb                      
 libgpg-error0                               1.47-3build2.1                        deb                      
-libgssapi-krb5-2                            1.20.1-6ubuntu2.12                    deb                      
+libgssapi-krb5-2                            1.20.1-6ubuntu2.13                    deb                      
 libhogweed6t64                              3.9.1-2.2build1.1                     deb                      
 libidn2-0                                   2.3.7-2build1.1                       deb                      
-libjq1                                      1.7.1-3ubuntu0.24.04.3                deb                      
-libk5crypto3                                1.20.1-6ubuntu2.12                    deb                      
+libjq1                                      1.7.1-3ubuntu0.24.04.4                deb                      
+libk5crypto3                                1.20.1-6ubuntu2.13                    deb                      
 libkeyutils1                                1.6.3-3build1                         deb                      
-libkrb5-3                                   1.20.1-6ubuntu2.12                    deb                      
-libkrb5support0                             1.20.1-6ubuntu2.12                    deb                      
+libkrb5-3                                   1.20.1-6ubuntu2.13                    deb                      
+libkrb5support0                             1.20.1-6ubuntu2.13                    deb                      
 libksba8                                    1.6.6-1build1                         deb                      
 libldap-common                              2.6.10+dfsg-0ubuntu0.24.04.1          deb                      
 libldap2                                    2.6.10+dfsg-0ubuntu0.24.04.1          deb                      
@@ -337,7 +337,7 @@ libzstd1                                    1.5.5+dfsg2-2ubuntu0.1              
 limiter                                     4.1.0                                 npm                      
 locales                                     2.39-0ubuntu8.13                      deb                      
 log                                         10.0.0                                npm                      
-login                                       1:4.13+dfsg1-4ubuntu3.2               deb                      
+login                                       1:4.13+dfsg1-4ubuntu3.4               deb                      
 logsave                                     1.47.0-2.4~exp1ubuntu4.1              deb                      
 lossless-json                               4.3.3                                 npm                      
 lru-cache                                   11.5.1                                npm                      
@@ -395,7 +395,7 @@ os-tmpdir                                   1.0.2                               
 pac-proxy-agent                             7.2.0                                 npm                      
 pac-resolver                                7.0.1                                 npm                      
 parseurl                                    1.3.3                                 npm                      
-passwd                                      1:4.13+dfsg1-4ubuntu3.2               deb                      
+passwd                                      1:4.13+dfsg1-4ubuntu3.4               deb                      
 patch                                       2.7.6-7ubuntu0.24.04.2                deb                      
 path-key                                    3.1.1                                 npm                      
 path-to-regexp                              8.4.2                                 npm                      
